@@ -22,5 +22,6 @@
         <file>img/wrap.svg</file>
         <file>img/new.svg</file>
         <file>img/open.svg</file>
+        <file>img/logo.png</file>
     </qresource>
 </RCC>
